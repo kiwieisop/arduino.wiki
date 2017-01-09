@@ -18,18 +18,18 @@ Le 9600 dans les parenthèse de l'initialisation correspond à un nombre de cara
 const int NOMDELACONSTANTE=valeur;
 
 **Déclarer une condition**
-int compteur;
-void setup()
-{
-    Serial.begin(9600);
-    compteur=1;
-}
-void loop()
-{
-    if (compteur<=20)
-    {
-        Serial.println(compteur);
-        compteur=compteur+1;
-    }
-}
+`int compteur;`
+`void setup()`
+`{`
+    `Serial.begin(9600);`
+    `compteur=1;`
+`}`
+`void loop()`
+`{`
+    `if (compteur<=20)`
+    `{`
+        `Serial.println(compteur);`
+        `compteur=compteur+1;`
+    `}`
+`}`
 
